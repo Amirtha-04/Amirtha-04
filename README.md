@@ -1,4 +1,4 @@
-## Hi there 👋
+## Heyyyy Everyone
 
 <!--
 **Amirtha-04/Amirtha-04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
